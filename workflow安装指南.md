@@ -4,6 +4,9 @@
 2. 如果workflow对应安装指南有其它包依赖，也需要安装下，比如ocr中需要`brew install pngpaste `
 3. 进入Alfred workflow下，选中安装的workflow，单击右键，选择`Open in Terminal`,执行`npm install`安装所需包即可
 
+
+
+
 安装完毕即可使用
 
 
